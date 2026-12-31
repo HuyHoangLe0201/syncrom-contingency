@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use syncrom or this reproducibility code, please cite the accompanying study."
+type: software
+title: "syncrom: Partially Identified Reduced-Order Synchronous Models for Uncertainty-Bounded Contingency Screening"
+version: 1.0.0
+date-released: 2026-12-31
+license: MIT
+repository-code: "https://github.com/HuyHoangLe0201/syncrom-contingency"
+authors:
+  - family-names: Le
+    given-names: Huy Hoang
+    orcid: "https://orcid.org/0009-0009-2138-5468"
+    email: "lhhoang@powermore.vn"
+    affiliation: "R&D Department, Powermore Ltd., Da Nang, Vietnam"
+keywords:
+  - reduced-order modeling
+  - parameter identifiability
+  - optimal experimental design
+  - conformal prediction
+  - transient stability

@@ -1,0 +1,39 @@
+# Python bytecode and packaging artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Large simulation caches and binary archives
+*.pkl
+*.npz
+*.h5
+*.hdf5
+
+# Manuscript and document files (excluded from public code repository)
+*.tex
+*.pdf
+*.bib
+*.bbl
+*.blg
+*.aux
+*.log
+*.out
+*.zip
+*.docx
+
+# Local OS / editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

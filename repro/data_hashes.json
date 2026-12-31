@@ -1,0 +1,12 @@
+{
+  "root": "D:\\b\u00e1ch khoa \u0110\u00e0 N\u1eb5ng\\nghiencuukhoahoc\\DT_project_Purdue\\Stage1_input\\PI-DeepONet_reproduce\\inverter_paper\\PI-DeepONet_inverter\\FL-DAE-PINN-DeepONet\\AL\\paper2\\ROM\\EPSR_submission",
+  "files": {
+    "repro/results_baselines.json": "d513c6707f9653fd5f7ca42e60f2ad2c462db35f85a31adf5c8b92efae82f1b5",
+    "repro/results_conformal.json": "40f253ee9a74b6680f395461cfb5b2836aa6efc7827c246e5b06ef8a49b59331",
+    "repro/results_forecastability.json": "cd8c3203c494c0139751da1cb45ee6507323ac40db75364837060344a811d609",
+    "repro/results_gesl_appendix.json": "acfc18c132ff9ce55c876620c847454963ba0fc07d091aee76627a647820277e",
+    "repro/results_stress.json": "89dc634ce0cf8d9a81f0b158424d24ce9640bb4651bb30f231d455f395197c98",
+    "repro/results_sync.json": "d2b10c5dc4bc82ec107df88bbf0c106756d5fc3322f0d7a366a6c78358e7a05e",
+    "repro/results_wecc.json": "5a1987e55a59d9c7ecb1f4040de56c39e3105d471c5dd08fa51bcbd0b1371d8f"
+  }
+}
